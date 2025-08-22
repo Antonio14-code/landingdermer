@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dermer IA | MedConauti</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">MedConauti</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="dermer.html" class="activo">Dermer</a>
+      <a href="oftalmer.html">Oftalmer</a>
+    </nav>
+  </header>
+
+  <section class="hero-dermer">
+    <div class="hero-content">
+      <h1>DERMER IA</h1>
+      <p>Diagnóstico dermatológico asistido por IA. Analiza lesiones en tiempo real y ofrece soporte clínico para profesionales de la salud.</p>
+    </div>
+  </section>
+
+  <section class="seccion" style="background-color: #f8fafc;">
+    <div class="contenido">
+      <h2>¿Qué es Dermer IA?</h2>
+      <p>Dermer es un modelo de inteligencia artificial entrenado para identificar una amplia gama de **condiciones dermatológicas** comunes. Al subir una imagen clínica de una lesión, el sistema analiza sus características (color, forma, bordes) para generar un diagnóstico preliminar y recomendaciones de seguimiento. Su alta precisión y capacidad de trabajo sin conexión lo hacen una herramienta ideal para consultorios y misiones de salud en zonas remotas.</p>
+    </div>
+  </section>
+
+  <section class="seccion" style="background-color: #ffffff;">
+    <div class="contenido">
+      <h2>Beneficios Clave</h2>
+      <div class="beneficios-grid">
+        <div class="beneficio-item">
+          <h3>Evaluación Rápida y Precisa</h3>
+          <p>Obtén un diagnóstico preliminar en segundos, mejorando la eficiencia de tus consultas.</p>
+        </div>
+        <div class="beneficio-item">
+          <h3>Sin Conexión a Internet</h3>
+          <p>Funciona de manera local, ideal para uso en lugares sin conectividad.</p>
+        </div>
+        <div class="beneficio-item">
+          <h3>Interfaz Intuitiva</h3>
+          <p>Diseñada para ser fácil de usar por personal médico, sin requerir conocimientos técnicos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="dermer-demo" style="background-color: #f8fafc;">
+    <div class="contenido">
+      <h2>Simulador de Diagnóstico Dermatológico</h2>
+      <p>Sube una imagen de una condición de la piel para obtener un diagnóstico simulado por nuestra IA especializada en dermatología.</p>
+      <div class="demo-card">
+        <div class="upload-area" id="upload-area">
+          <span id="upload-text">Haz clic o arrastra una imagen aquí</span>
+          <input type="file" id="upload-input" accept="image/*" />
+        </div>
+        <div class="image-preview" id="image-preview"></div>
+        <button id="analyze-button" onclick="simularDiagnostico()" disabled>Analizar con Dermer IA</button>
+        <div id="resultado-demo" class="resultado-demo">
+          <h4>Diagnóstico del Agente Dermer IA:</h4>
+          <p id="diagnostico-p">Esperando la imagen para el análisis...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="background-color: #ffffff;">
+    <div class="contenido">
+      <h2>Galería de Casos Simulados</h2>
+      <div class="galeria-grid">
+        <div class="caso">
+          <img src="placeholder_psoriasis.jpg" alt="Psoriasis" class="galeria-img">
+          <h3>Psoriasis</h3>
+          <p>Placas enrojecidas y escamosas. Típico en codos y rodillas.</p>
+        </div>
+        <div class="caso">
+          <img src="placeholder_melanoma.jpg" alt="Melanoma" class="galeria-img">
+          <h3>Melanoma</h3>
+          <p>Lesión pigmentada con bordes irregulares. Requiere evaluación clínica.</p>
+        </div>
+        <div class="caso">
+          <img src="placeholder_acne.jpg" alt="Acné" class="galeria-img">
+          <h3>Acné</h3>
+          <p>Aparición de pústulas y nódulos. La IA ayuda a identificar su severidad.</p>
+        </div>
+        <div class="caso">
+          <img src="placeholder_vitiligo.jpg" alt="Vitiligo" class="galeria-img">
+          <h3>Vitiligo</h3>
+          <p>Áreas de piel sin pigmento. El modelo reconoce patrones de despigmentación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="faq-dermer" style="background-color: #f8fafc;">
+    <div class="contenido">
+      <h2>Preguntas Frecuentes</h2>
+      <div class="acordeon-faq">
+
+        <details class="faq-item">
+          <summary>¿Qué tan preciso es el diagnóstico de Dermer?</summary>
+          <div class="faq-content"><p>La precisión de Dermer es muy alta, comparable a la de un dermatólogo junior. Sin embargo, siempre debe ser usado como una herramienta de apoyo y la decisión final debe ser tomada por un profesional de la salud.</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary>¿Qué tipo de imágenes puedo subir?</summary>
+          <div class="faq-content"><p>Funciona mejor con fotos de buena calidad, bien iluminadas y enfocadas en la lesión. Evita imágenes borrosas o con reflejos.</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary>¿Dermer reemplaza a un médico?</summary>
+          <div class="faq-content"><p>No. Dermer es una herramienta complementaria. Su función es acelerar el proceso de diagnóstico y ofrecer una segunda opinión, pero no reemplaza la consulta ni el criterio clínico de un profesional.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenido">
+      <p>&copy; 2025 MedConauti.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="dermer.js"></script>
+
+</body>
+</html>

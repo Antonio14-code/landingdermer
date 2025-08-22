@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Med Conauti</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="logo">MedConauti</div>
+        <nav>
+            <a href="#programa">Funcionalidad</a>
+            <a href="#beneficios">¿Que es?</a>
+            <a href="#testimonios">Testimonios</a>
+            <a href="#faq">Preguntas</a>
+            <button class="btn-solid" onclick="mostrarSeccionPlanes()">Ver planes</button>
+            <a href="dermer.html">Dermer</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>MedConauti</h1>
+            <p>MedConauti es una plataforma médica asistida por inteligencia artificial, desarrollada para brindar diagnósticos preliminares y recomendaciones clínicas de manera rápida y precisa. Nuestro sistema integra modelos avanzados en dermatología y oftalmología para apoyar la toma de decisiones de profesionales de la salud.</p>
+            <a href="#precio" class="cta-button">Solicita acceso ahora</a>
+        </div>
+        <div class="hero-img">
+            <img src="logo.jpg" alt="IA Médica" />
+        </div>
+    </section>
+
+    <section class="seccion dark" id="programa">
+        <div class="contenido">
+            <h2>¿Cómo Funciona?</h2>
+            <ol>
+                <li>Escribe tu consulta al modelo de Inteligencia Artificial.</li>
+                <li>El modelo procesara tu consulta mediante busqueda inteligente.</li>
+                <li>Obtienes un diagnostico de posibles enfermedades.</li>
+            </ol>
+            
+            <div class="chat-box" id="chat-simulator">
+                <div class="chat-header">
+                    <img src="logo.jpg" alt="Logo MedConauti" class="chat-avatar">
+                    <h3>Simulador MedConauti</h3>
+                </div>
+                <div class="chat-messages" id="chat-messages">
+                    <div class="chat-message bot-message">
+                        <p>¡Hola! Describe una lesión clínica o una condición para que te ayude con un posible diagnóstico.</p>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <textarea id="inputPrompt" placeholder="Describe una lesión, síntomas..."></textarea>
+                    <button id="sendButton" onclick="simularRespuesta()">Enviar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="upgrade-wrapper">
+        <div class="seccion-upgrade">
+            <div class="upgrade-container">
+                <div class="upgrade-header">
+                    <h2>¿Quieres más funciones potentes de diagnóstico médico con IA?</h2>
+                    <p>Actualiza a la versión Pro para desbloquear análisis de imágenes médicas, modelos avanzados y respuestas clínicas ilimitadas.</p>
+                </div>
+                <div class="upgrade-buttons">
+                    <button class="btn-solid" onclick="mostrarSeccionPlanes()">Ver planes</button>
+                    <button class="btn-outline">Probar gratis</button>
+                </div>
+                <div class="upgrade-benefits">
+                    <div class="benefit-card">
+                        <h3>Lorem</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Lorem</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Lorem</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion beneficios" id="beneficios">
+        <div class="contenido">
+            <h2>¿Qué es MedConauti?</h2>
+            <p><strong>MedConauti</strong> es la primera plataforma de IA médica desarrollada por practicantes de SENATI. Su objetivo es democratizar el acceso a herramientas de diagnóstico asistido en zonas de difícil acceso, permitiendo a los médicos de campo obtener una segunda opinión rápida y confiable. El sistema fue entrenado con grandes volúmenes de datos clínicos para asegurar la máxima precisión.</p>
+        </div>
+
+        <div class="tarjeta-lanzamiento">
+            <div class="info-box">
+                <div class="icono-calendario">📅</div>
+                <h3>Desarrollo reciente</h3>
+                <p>Lanzado en Google I/O 2025</p>
+                <h2>mayo<br><span>2025</span></h2>
+                <p class="nota">Publicado como parte de los esfuerzos continuos de practicantes de <strong>SENATI </strong></p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="seccion" id="testimonios">
+        <div class="contenido">
+            <h2>Testimonios Reales</h2>
+            <blockquote>“Gemma nos permite evaluar lesiones en zonas sin cobertura. Es rápida y precisa.”<br><span>— Dra. Carla Romero, Amazonas</span></blockquote>
+            <blockquote>“Gracias a esta herramienta hemos detectado casos de cáncer de piel tempranos.”<br><span>— Centro de Salud Vida+</span></blockquote>
+        </div>
+    </section>
+
+    <section class="seccion" id="faq">
+        <div class="contenido">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="acordeon-faq">
+
+                <details class="faq-item">
+                    <summary>¿Funciona sin internet?</summary>
+                    <div class="faq-content">
+                        <p>Sí, el sistema funciona 100% de manera local, sin requerir conexión.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Es seguro?</summary>
+                    <div class="faq-content">
+                        <p>Completamente. Los datos no se envían a ningún servidor externo.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Está pensado para profesionales médicos?</summary>
+                    <div class="faq-content">
+                        <p>Sí. La interfaz es ideal para médicos en clínicas o campo.</p>
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="seccion" id="garantia">
+        <div class="contenido">
+            <h2>Garantía de Satisfacción</h2>
+            <p>Prueba Gemma IA Médica por 7 días. Si no estás conforme, ¡te devolvemos el 100%!</p>
+        </div>
+    </section>
+
+    <section class="seccion" id="seccion-planes" style="display: none;">
+        <div class="contenido">
+            <h2>Cambia tu plan</h2>
+            <p class="subtitulo">Selecciona tu mejor opcion para obtener MedConauti</p>
+
+            <div class="selector-toggle">
+                <button class="btn-toggle active">Mensual</button>
+                <button class="btn-toggle">Anual <span class="save-tag">Ahorra 20%</span></button>
+            </div>
+
+            <div class="precios-grid">
+
+                <label class="plan-select-wrapper">
+                    <input type="radio" name="plan" value="gratis" hidden>
+                    <div class="plan-card">
+                        <h3>Gratis</h3>
+                        <p class="precio">$0</p>
+                        <p class="descripcion">Uso limitado</p>
+                        <button class="btn-plan">Iniciar gratis</button>
+                    </div>
+                </label>
+
+                <label class="plan-select-wrapper">
+                    <input type="radio" name="plan" value="estandar" hidden>
+                    <div class="plan-card">
+                        <h3>Estandar</h3>
+                        <p class="precio">$9.99<span>/mensual</span></p>
+                        <p class="descripcion">Acceso parcial a funcionalidades de IA</p>
+                        <button class="btn-plan">Adquirir Plan</button>
+                    </div>
+                </label>
+
+                <label class="plan-select-wrapper">
+                    <input type="radio" name="plan" value="pro" hidden>
+                    <div class="plan-card">
+                        <div class="popular-badge">Popular</div>
+                        <h3>Pro</h3>
+                        <div class="descuento">30% OFF</div>
+                        <p class="precio"><span class="tachado">$49.99</span><br>$34.99<span>/mensual</span></p>
+                        <p class="descripcion">Acceso de un 60% del modelo IA</p>
+                        <button class="btn-plan btn-azul">Adquirir Plan</button>
+                    </div>
+                </label>
+
+                <label class="plan-select-wrapper">
+                    <input type="radio" name="plan" value="clinical" hidden checked>
+                    <div class="plan-card">
+                        <h3>Clinical+</h3>
+                        <p class="precio">$199.99<span>/mensual</span></p>
+                        <p class="descripcion">Acceso completo a MedConauti / Dermatologia / Oftamologia</p>
+                        <div class="contact-box">
+                            <p>For enterprise solutions, please contact our sales team:</p>
+                            <a href="mailto:sales@medgemma.org">ing@medconauti.org</a>
+                        </div>
+                    </div>
+                </label>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="contenido">
+            <p>&copy; 2025 MedConauti.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
